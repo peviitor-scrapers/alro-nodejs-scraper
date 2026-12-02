@@ -10,11 +10,11 @@
 | Location | JUD. OLT, MUN. SLATINA, STR. PITESTI, NR.116 |
 | Website | [https://www.alro.ro](https://www.alro.ro) |
 | Careers | [https://www.alro.ro/cariere/oportunitati-de-angajare](https://www.alro.ro/cariere/oportunitati-de-angajare) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
 ## Current Job Listings (18)
 
-_Generated: 2026-11-30T18:24:02.317Z_
+_Generated: 2026-12-02T01:14:48.126Z_
 
 ### INGINER AUTOMATIST
 
