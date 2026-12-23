@@ -10,11 +10,11 @@
 | Location | Slatina |
 | Website | [https://www.alro.ro](https://www.alro.ro) |
 | Careers | [https://www.alro.ro/cariere/oportunitati-de-angajare](https://www.alro.ro/cariere/oportunitati-de-angajare) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (18)
 
-_Generated: 2026-12-22T13:30:37.920Z_
+_Generated: 2026-12-23T13:08:01.659Z_
 
 ### INGINER AUTOMATIST
 
