@@ -21,6 +21,7 @@ async function checkAnafAvailability() {
 }
 
 import companyConfig from '../../scraper/config/company.js';
+import { withUpstreamRetry } from '../helpers/upstream-retry.js';
 
 // The template ships {{PLACEHOLDER}} config — the live API/ANAF checks only make
 // sense once a real company has been filled in.
@@ -276,7 +277,7 @@ describe('Integration: API Workflow', () => {
     });
 
     itIfAnaf('should complete the ANAF → Peviitor validation path', async () => {
-      const searchResults = await anaf.searchCompany(COMPANY_BRAND);
+      const searchResults = await withUpstreamRetry(() => anaf.searchCompany(COMPANY_BRAND));
       if (searchResults.length === 0) { console.warn('ANAF/CUIFirma search returned nothing - upstream search unavailable, skipping'); return; }
 
       const matchedCompany = searchResults.find(c =>
@@ -284,10 +285,10 @@ describe('Integration: API Workflow', () => {
       );
       expect(matchedCompany).toBeDefined();
 
-      const anafData = await anaf.getCompanyFromANAF(matchedCompany.cui.toString());
+      const anafData = await withUpstreamRetry(() => anaf.getCompanyFromANAF(matchedCompany.cui.toString()));
       expect(namesMatch(anafData.name, COMPANY_NAME)).toBe(true);
       expect(anafData.inactive).toBe(false);
-    }, 30000);
+    }, 240000);
 
     itIfApi('should have matching CIF in company core', async () => {
       const companyResult = await companyModule.validateAndGetCompany();
