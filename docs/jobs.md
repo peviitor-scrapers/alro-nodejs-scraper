@@ -7,14 +7,14 @@
 | CIF | 1515374 |
 | Brand | Alro |
 | Status | activ |
-| Location | JUD. OLT, MUN. SLATINA, STR. PITESTI, NR.116 |
+| Location | Slatina |
 | Website | [https://www.alro.ro](https://www.alro.ro) |
 | Careers | [https://www.alro.ro/cariere/oportunitati-de-angajare](https://www.alro.ro/cariere/oportunitati-de-angajare) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
-## Current Job Listings (18)
+## Current Job Listings (19)
 
-_Generated: 2026-12-30T13:41:31.686Z_
+_Generated: 2026-12-31T13:55:40.144Z_
 
 ### INGINER AUTOMATIST
 
@@ -140,4 +140,10 @@ _Generated: 2026-12-30T13:41:31.686Z_
 - **URL:** [https://www.alro.ro/cariere/detalii-job/specialist-logistica](https://www.alro.ro/cariere/detalii-job/specialist-logistica)
 - **Work Mode:** on-site
 - **Location:** Slatina
+- **Status:** scraped
+
+### FINISOR LAMINATE SI TREFILATE
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3479625](https://mediere.anofm.ro/app/module/mediere/job/3479625)
+- **Location:** SLATINA
 - **Status:** scraped
