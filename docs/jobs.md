@@ -7,14 +7,14 @@
 | CIF | 1515374 |
 | Brand | Alro |
 | Status | activ |
-| Location | Slatina |
+| Location | JUD. OLT, MUN. SLATINA, STR. PITESTI, NR.116 |
 | Website | [https://www.alro.ro](https://www.alro.ro) |
 | Careers | [https://www.alro.ro/cariere/oportunitati-de-angajare](https://www.alro.ro/cariere/oportunitati-de-angajare) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-01 |
 
 ## Current Job Listings (19)
 
-_Generated: 2026-12-31T13:55:40.144Z_
+_Generated: 2027-01-01T14:31:30.844Z_
 
 ### INGINER AUTOMATIST
 
